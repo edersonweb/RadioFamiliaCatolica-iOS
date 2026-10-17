@@ -45,9 +45,7 @@ workflows:
       - build/ios/ipa/*.ipa
       - /tmp/xcodebuild_logs/*.log
 
-    # Para enviar automaticamente ao TestFlight/App Store, conecte a conta
-    # Apple Developer em Codemagic (Teams > Integrations) e descomente abaixo.
-    # publishing:
-    #   app_store_connect:
-    #     auth: integration
-    #     submit_to_testflight: true
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
