@@ -1,0 +1,51 @@
+name: RadioFamiliaCatolica
+options:
+  bundleIdPrefix: br.com.radiofamiliacatolica
+  deploymentTarget:
+    iOS: "16.0"
+  developmentLanguage: pt-BR
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "2.2.4"
+    CURRENT_PROJECT_VERSION: "18"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+
+targets:
+  RadioFamiliaCatolica:
+    type: application
+    platform: iOS
+    sources:
+      - path: RadioFamiliaCatolica
+        excludes:
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: br.com.radiofamiliacatolica
+        PRODUCT_NAME: RadioFamiliaCatolica
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: 9JQC88U26K
+        GENERATE_INFOPLIST_FILE: NO
+        SUPPORTS_MACCATALYST: NO
+    info:
+      path: RadioFamiliaCatolica/Info.plist
+      properties:
+        CFBundleDisplayName: "Rádio Família Católica"
+        CFBundleDevelopmentRegion: pt_BR
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - audio
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIUserInterfaceStyle: Light
+        ITSAppUsesNonExemptEncryption: false
+    scheme:
+      gatherCoverageData: false
