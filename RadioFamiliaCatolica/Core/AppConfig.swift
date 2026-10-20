@@ -12,8 +12,6 @@ enum AppConfig {
     static let youtubeAPIKey = "AIzaSyDV3nCtZ2sqOC2yVKIZAhejDD8PB7abCVo"
 
     static let whatsappNumber = "5519988102977"
-    static let pixKey = "pix@radiofamiliacatolica.com.br"
-    static let pixOwner = "Éderson Domingues"
 
     static let location = "Limeira / São Paulo / Brasil"
     static let developedBy = "Desenvolvido por Éderson Domingues"

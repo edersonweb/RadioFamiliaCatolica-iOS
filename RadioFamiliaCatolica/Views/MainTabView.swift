@@ -7,7 +7,6 @@ struct MainTabView: View {
         case radio
         case videos
         case news
-        case donation
         case about
     }
 
@@ -30,12 +29,6 @@ struct MainTabView: View {
                     Label("Notícias", systemImage: "newspaper")
                 }
                 .tag(Tab.news)
-
-            DonationView()
-                .tabItem {
-                    Label("Apoie", systemImage: "heart")
-                }
-                .tag(Tab.donation)
 
             AboutView()
                 .tabItem {
